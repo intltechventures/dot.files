@@ -43,3 +43,6 @@ export GIT_AUTHOR_NAME="Kelvin D. Meeks"
 export GIT_COMMITTER_NAME="Kelvin D. Meeks"
 
 export MAVEN_OPTS=-Xmx512m
+
+
+goListMyFunctions
