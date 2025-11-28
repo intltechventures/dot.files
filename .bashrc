@@ -31,10 +31,11 @@ function goGitThirdPartyClones(){
 
 
 function goListMyFunctions(){
-	echo "goGitMyAbbreviations"
-	echo "goGitMyDev"
-	echo "goGitMyDotfiles"
-	echo "goGitThirdPartyFunctions"
+  echo "goListMyFunctions() - output list of my bash function definitions, defined in .bashrc"
+	echo "- goGitMyAbbreviations"
+	echo "- goGitMyDev"
+	echo "- goGitMyDotfiles"
+	echo "- goGitThirdPartyFunctions"
 }
 
 
