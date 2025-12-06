@@ -47,3 +47,6 @@ export MAVEN_OPTS=-Xmx512m
 
 
 goListMyFunctions
+goGitMyDev
+pwd
+
