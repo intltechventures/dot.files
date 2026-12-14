@@ -13,6 +13,7 @@ function up(){
 function goGitMyAbbreviations(){
     cd /C/gitRepository/git/Consulting.Project.Tools
     vi Abbreviations.md
+    git diff Abbreviations.md
 }
 
 function goGitMyDev(){
@@ -29,12 +30,19 @@ function goGitThirdPartyClones(){
     cd /C/gitRepository/thirdparty.github.clones
 }
 
+function goGitMyPersonalPrivateScripts() {
+    cd /C/gitRepository/Personal.Private.Scripts
+    ls -lsa
+}
+
+
 
 function goListMyFunctions(){
   echo "goListMyFunctions() - output list of my bash function definitions, defined in .bashrc"
 	echo "- goGitMyAbbreviations"
 	echo "- goGitMyDev"
 	echo "- goGitMyDotfiles"
+  echo "- goGitMyPersonalPrivateScripts"
 	echo "- goGitThirdPartyFunctions"
 }
 
