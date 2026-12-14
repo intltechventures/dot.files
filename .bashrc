@@ -23,7 +23,7 @@ function goGitMyDev(){
 
 function goGitMyDotfiles(){
   cd /C/gitRepository/git/dot.files
-  ls -lsa 
+  git status
 }
 
 function goGitThirdPartyClones(){
@@ -31,8 +31,8 @@ function goGitThirdPartyClones(){
 }
 
 function goGitMyPersonalPrivateScripts() {
-    cd /C/gitRepository/Personal.Private.Scripts
-    ls -lsa
+  cd /C/gitRepository/Personal.Private.Scripts
+  git status
 }
 
 
