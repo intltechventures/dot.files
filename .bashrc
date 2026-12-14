@@ -21,7 +21,7 @@ function goGitMyDev(){
 }
 
 
-function goGitMyDotfiles(){
+function goGitMyDotFiles(){
   cd /C/gitRepository/git/dot.files
   git status
 }
@@ -31,7 +31,7 @@ function goGitThirdPartyClones(){
 }
 
 function goGitMyPersonalPrivateScripts() {
-  cd /C/gitRepository/Personal.Private.Scripts
+  cd /C/gitRepository/git/Personal.Private.Scripts
   git status
 }
 
@@ -41,7 +41,7 @@ function goListMyFunctions(){
   echo "goListMyFunctions() - output list of my bash function definitions, defined in .bashrc"
 	echo "- goGitMyAbbreviations"
 	echo "- goGitMyDev"
-	echo "- goGitMyDotfiles"
+	echo "- goGitMyDotFiles"
   echo "- goGitMyPersonalPrivateScripts"
 	echo "- goGitThirdPartyFunctions"
 }
